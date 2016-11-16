@@ -8,4 +8,20 @@
       12:24:19 BEGIN
       12:24:26 END
 
+  GQL:
 
+      SELECT LAG([Column1]), [Column1], [Column2] FROM ['log.txt' -columndelimiter=' ']
+                12:17:56  BEGIN
+      12:17:56  12:18:12  END
+      12:18:12  12:24:19  BEGIN
+      12:24:19  12:24:26  END
+
+      SELECT [Time1], [Time2], datediff(s, [Time1], [Time2]) 
+        FROM 
+          (
+          SELECT LAG([Column1]) [Time1], [Column1] [Time2], [Column2] [Type] 
+            FROM ['log.txt' -columndelimiter=' ']) 
+          )
+        WHERE [Column2] = 'END'
+      12:17:56  12:18:12  16
+      12:24:19  12:24:26  7
