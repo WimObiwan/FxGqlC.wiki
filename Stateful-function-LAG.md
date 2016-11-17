@@ -57,4 +57,4 @@ Similar to [T-SQL LAG Function](https://msdn.microsoft.com/en-us/library/hh23125
 
 ## Compatibility
 
-Added in [v2.6](New in v2.6).
+Added in [*v2.6*](New in v2.6).
