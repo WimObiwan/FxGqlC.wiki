@@ -34,3 +34,7 @@ The delimiter between the columns is just whitespace (1 or more characters), so 
     15:14   -3767.40576271187
     15:15   -3768.64455932203
     15:16   -3767.9026779661
+
+#### Compatibility
+
+Added in [*v2.5*](New in v2.5).
