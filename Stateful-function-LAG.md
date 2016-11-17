@@ -8,12 +8,14 @@ Similar to [T-SQL LAG Function](https://msdn.microsoft.com/en-us/library/hh23125
 
     LAG ( expression [ , offset [ , default ] ] )
 
- * `expression`
+ * `expression`  
    The expression to take from a previous row
- * `offset` (optional)
-   The number of rows to go back.  This number must be possitive.  Zero means the current row.
- * `default` (optional)
+ * `offset`  
+   The number of rows to go back.  This number must be possitive.  Zero means the current row.  
+   Optional, default value: 1.
+ * `default` (optional)  
    The value to use when the previous row is unavailable.
+   Optional, default value: datatype-dependent.
 
 ## Examples
 
