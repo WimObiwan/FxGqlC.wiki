@@ -1,6 +1,6 @@
 ## TOSTRINGRADIX and FROMSTRINGRADIX
 
-Functions TOSTRINGRADIX and FROMSTRINGRADIX can be used for integer to string conversion (or back) while specifying the radix of the number.  This is useful for displaying numbers in e.g. hexadecimal format.  The radix must be 2, 8, 10 or 16.
+Functions `TOSTRINGRADIX` and `FROMSTRINGRADIX` can be used for integer to string conversion (or back) while specifying the radix of the number.  This is useful for displaying numbers in e.g. hexadecimal format.  The radix must be 2, 8, 10 or 16.
 
 ### Examples
 
@@ -14,3 +14,7 @@ Functions TOSTRINGRADIX and FROMSTRINGRADIX can be used for integer to string co
         FROMSTRINGRADIX('2000', 8), FROMSTRINGRADIX('00400', 16), 
         FROMSTRINGRADIX('002000', 8)
         -- Returns 1024    1024    1024    1024    1024
+
+### Compatibility
+
+Added in [*v2.5*](New in v2.5).
