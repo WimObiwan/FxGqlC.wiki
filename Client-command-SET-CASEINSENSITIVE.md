@@ -5,12 +5,16 @@ The default is case insensitive. This setting only affects the string comparison
 
 ## Examples
 
-    SELECT 'test' = 'TEST'  -- Returns True, because case insensitive is the default
+    SELECT 'test' = 'TEST'
+        -- Returns True, because case insensitive is the default
     !SET CASEINSENSITIVE OFF
-    SELECT 'test' = 'TEST'  -- Returns False, since the case differs
-    select 'test' = 'TEST'  -- Doesn't give an error, since the GQL syntax remains case insensitive
+    SELECT 'test' = 'TEST'
+        -- Returns False, since the case differs
+    select 'test' = 'TEST'
+        -- Doesn't give an error, since the GQL syntax remains case insensitive
     !SET CASEINSENSITIVE ON
-    SELECT 'test' = 'TEST'  -- Returns True
+    SELECT 'test' = 'TEST'
+        -- Returns True
 
 ## Compatibility
 
