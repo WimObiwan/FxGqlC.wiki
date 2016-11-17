@@ -49,3 +49,7 @@ Similar to [T-SQL LAG Function](https://msdn.microsoft.com/en-us/library/hh23125
 
     12:17:56  12:18:12  16
     12:24:19  12:24:26  7
+
+## Compatibility
+
+Added in [v2.6](New in v2.6).
