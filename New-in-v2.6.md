@@ -1,3 +1,3 @@
 # New features
 
-* [Stateful function LAG](Stateful function LAG)
+* New [Functions (Other)](Functions (Other)): [Stateful function LAG](Functions-(Other)#stateful-function-lag)
