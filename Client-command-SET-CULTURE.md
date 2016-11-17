@@ -5,7 +5,8 @@ Culture can be changed with the client command `!SET CULTURE <id>`  This is espe
 
 ## Examples
     -- Examples with FLOAT
-    SELECT 19.5, convert(float, '19.5'), convert(float, '19,5') -- Returns 19.5    19.5    195
+    SELECT 19.5, convert(float, '19.5'), convert(float, '19,5') 
+                -- Returns 19.5    19.5    195
     !SET CULTURE 'nl-BE'  -- or !SET CULTURE nl-BE
     SELECT 19.5 -- Returns 19,5 , since the GQL parser remains culture invariant,
                 -- but the output is changed by the Flemish culture.
