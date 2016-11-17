@@ -6,3 +6,7 @@ This this datatype is represented internally by the .net type `Double`,  so the 
 
     SELECT 19.5, 18+1.5, CONVERT(FLOAT, '19.5')
         -- Returns:  19.5  19.5  19.5
+
+### Compatibility
+
+Added in [*v2.5*](New in v2.5).
