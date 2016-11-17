@@ -1,10 +1,11 @@
-## Description
+
+## Stateful function LAG
 
 A very useful to get (part of) a previous row.  A common practise is to correlate the start and end of actions in a log file, e.g. to determine excessive delays.
 
 Similar to [T-SQL LAG Function](https://msdn.microsoft.com/en-us/library/hh231256.aspx).
 
-## Syntax
+### Syntax
 
     LAG ( expression [ , offset [ , default ] ] )
 
@@ -17,27 +18,27 @@ Similar to [T-SQL LAG Function](https://msdn.microsoft.com/en-us/library/hh23125
    The value to use when the previous row is unavailable.  
    Optional, default value: datatype-dependent.
 
-## Examples
+### Examples
 
-### Original file
+#### Original file
 
     12:17:56 BEGIN
     12:18:12 END
     12:24:19 BEGIN
     12:24:26 END
 
-### Example 1
+#### Example 1
 
     SELECT LAG([Column1]), [Column1], [Column2] FROM ['log.txt' -columndelimiter=' ']
 
-#### Output
+##### Output
 
               12:17:56  BEGIN
     12:17:56  12:18:12  END
     12:18:12  12:24:19  BEGIN
     12:24:19  12:24:26  END
 
-### Example 2
+#### Example 2
 
     SELECT [Time1], [Time2], datediff(s, [Time1], [Time2]) 
       FROM 
@@ -47,16 +48,16 @@ Similar to [T-SQL LAG Function](https://msdn.microsoft.com/en-us/library/hh23125
         )
       WHERE [Column2] = 'END'
 
-#### Output
+##### Output
 
     12:17:56  12:18:12  16
     12:24:19  12:24:26  7
 
-## Limitations
+### Limitations
 
 * The order is always the original order of the file.
 * You cannot find a previous value using a condition (such as a *correlation ID*).  This feature is on the roadmap ([issue #50](../../issues/50)). 
 
-## Compatibility
+### Compatibility
 
 Added in [*v2.6*](New in v2.6).
