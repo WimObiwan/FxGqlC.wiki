@@ -2,7 +2,7 @@
 
 A very useful to get (part of) a previous row.  A common practise is to correlate the start and end of actions in a log file, e.g. to determine excessive delays.
 
-Similar to (T-SQL LAG Function)[https://msdn.microsoft.com/en-us/library/hh231256.aspx].
+Similar to [T-SQL LAG Function](https://msdn.microsoft.com/en-us/library/hh231256.aspx).
 
 ## Syntax
 
