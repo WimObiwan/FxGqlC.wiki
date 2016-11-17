@@ -23,3 +23,7 @@ Culture can be changed with the client command `!SET CULTURE <id>`  This is espe
     SELECT 'change' < 'dollar'  -- Returns True
     !SET CULTURE ''
     SELECT 'change' < 'dollar'  -- Returns True
+
+## Compatibility
+
+Added in [*v2.5*](New in v2.5).
