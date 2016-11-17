@@ -50,6 +50,11 @@ Similar to [T-SQL LAG Function](https://msdn.microsoft.com/en-us/library/hh23125
     12:17:56  12:18:12  16
     12:24:19  12:24:26  7
 
+## Limitations
+
+* The order is always the original order of the file.
+* You cannot find a previous value using a condition (such as a *correlation ID*).  This feature is on the roadmap ([issue #50](../../issues/50)). 
+
 ## Compatibility
 
 Added in [v2.6](New in v2.6).
