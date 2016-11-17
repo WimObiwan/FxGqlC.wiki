@@ -1,4 +1,4 @@
-## ENLIST and ENLISTDISTINCT.
+## ENLIST and ENLISTDISTINCT
 
 `ENLIST` creates a string value containing the list of all string values in their original order.  
 `ENLISTDISTINCT` creates a similar list, but the dupplicate values are removed, and the list is ordered.
