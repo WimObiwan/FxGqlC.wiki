@@ -8,7 +8,7 @@ This can be a very heavy operation:
 
 ### Example
 
-SELECT BOTTOM 25 * FROM [AirportCodes.csv]
+    SELECT BOTTOM 25 * FROM [AirportCodes.csv]
 
 ### Compatibility
 
