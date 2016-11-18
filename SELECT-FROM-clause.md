@@ -38,3 +38,43 @@ The delimiter between the columns is just whitespace (1 or more characters), so 
 #### Compatibility
 
 Added in [*v2.5*](New in v2.5).
+
+### -FORMAT=csv
+
+Support for CSV files. The lines are automatically split into columns occording to the CSV standard.
+
+    SELECT * FROM ['SampleFiles/AirportCodes.csv' -Format=csv] WHERE [Column1] match 'Belgium' 
+
+The input CSV files should be correctly formatted occording to RFC 4180: (explanation and examples based on Wikipedia)
+
+CSV is a delimited data format that has fields/columns separated by the comma character and records/rows terminated by newlines.
+
+    1997,Ford,E350
+    2000,Mercury,Cougar
+    
+A record ends at a line terminator. However, line-terminators can be embedded as data within fields (see below).
+All records should have the same number of fields, in the same order.
+Any field may be quoted (that is, enclosed within double-quote characters). Some fields must be quoted (see below).
+
+    "1997","Ford","E350"
+
+Fields with embedded commas must be quoted.
+
+    1997,Ford,E350,"Super, luxurious truck"
+
+Fields with embedded double-quote characters must be quoted, and each of the embedded double-quote characters must be represented by a pair of double-quote characters.
+
+    1997,Ford,E350,"Super, ""luxurious"" truck"
+
+Fields can contain embedded line breaks, in which case they must be quoted.
+
+    1997,Ford,E350,"Go get one now
+    they are going fast"
+
+Leading and trailing spaces and tabs are NOT trimmed automatically. This is conform RFC 4180, which states "Spaces are considered part of a field and should not be ignored."
+
+    1997, Ford, E350
+
+not same as
+
+    1997,Ford,E350
