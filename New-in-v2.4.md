@@ -2,6 +2,7 @@
 
 * New SELECT FROM-clause option [-FORMAT=csv](SELECT-FROM-clause#-formatcsv)
 * New SELECT construct [UNION](SELECT-UNION)
+* Added support for WARNINGs, to continue execution when a minor error occures.  These warnings are shown at the end of the execution of a query (batch).  They are not shown in the middle of the output.
 
 ## Braking changes
 
