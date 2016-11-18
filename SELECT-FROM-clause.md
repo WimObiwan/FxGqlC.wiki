@@ -82,3 +82,10 @@ not same as
 #### Compatibility
 
 Added in [*v2.4*](New in v2.4).
+
+## Compressed files
+
+* Support for ZIP files without password.
+* Support for additional compression files: 7-zip (.7z), TAR, GZip, BZIP2 and RAR.  Only compression files without password are currently supported.
+SELECT * FROM [AirportCodes.7z]
+  Added in [*v2.4*](New in v2.4).
