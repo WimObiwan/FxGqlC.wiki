@@ -4,4 +4,4 @@
 
 ## Braking changes
 
-* From now on, statements in a batch of GQL-statements must always be separated by a semicolon (`;`).  Previously, a semicolon was optional, and the parser was able to unambiguously detect the several statements.  Since the introduction of the UNION construct, this is gramatically no longer possible.
+* From now on, statements in a batch of GQL-statements must always be separated by a semicolon (`;`).  Previously, a semicolon was optional, and the parser was able to unambiguously detect the several statements.  Since the introduction of the `UNION` construct, this is gramatically no longer possible.
