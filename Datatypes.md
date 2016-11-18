@@ -10,3 +10,17 @@ This this datatype is represented internally by the .net type `Double`,  so the 
 ### Compatibility
 
 Added in [*v2.5*](New in v2.5).
+
+## INTEGER
+
+### Additions
+
+In all places where an integer value can be used, you can use a multiplier similar to the ISO (metric) prefix, to make the number more readable.
+Valid ISO prefixes are: k (kilo), M (Mega), G (Giga), T (Terra), P (Peta) and E (Exa)
+
+    SELECT TOP 10k * FROM [AirportCodes.csv]   -- selects the top 10000 records
+    SELECT 10k + 55   -- outputs the value 10055
+
+#### Compatibility
+
+Added in [*v2.4*](New in v2.4).
