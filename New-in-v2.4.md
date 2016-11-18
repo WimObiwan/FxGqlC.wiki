@@ -1,6 +1,7 @@
 ## New features
 
-* [New SELECT FROM-clause option -FORMAT=csv](SELECT-FROM-clause#-formatcsv)
+* New SELECT FROM-clause option [-FORMAT=csv](SELECT-FROM-clause#-formatcsv)
+* New SELECT construct [UNION](SELECT-UNION)
 
 ## Braking changes
 
