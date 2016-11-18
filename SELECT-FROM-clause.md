@@ -78,3 +78,7 @@ Leading and trailing spaces and tabs are NOT trimmed automatically. This is conf
 not same as
 
     1997,Ford,E350
+
+#### Compatibility
+
+Added in [*v2.4*](New in v2.4).
