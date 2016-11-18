@@ -18,3 +18,18 @@
 ### Compatibility
 
 Added in [*v2.5*](New in v2.5).
+
+## PREFIX 
+
+Aggregation function PREFIX returns the common prefix of all strings that are aggregated.
+
+### Example
+
+SELECT LEFT([Column1], 2), PREFIX([Column1])
+FROM ['SampleFiles/AirportCodes.csv' -Format=csv]
+GROUP BY LEFT([Column1], 2)
+HAVING LEN(PREFIX([Column1])) > 2
+
+### Compatibility
+
+Added in [*v2.4*](New in v2.4).
