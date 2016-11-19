@@ -12,5 +12,5 @@
   * The history has been extended from 10 to 50 lines, and some annoying bugs have been solved.
   * The history is preserved when restarting FxGqlC.
 * The `-logfile` is by default enabled, with the default file name `log.gql`.  
-  To override the filename, execute FxGqlC with the option `-logfile <file>`, or use the option `-logfile` without filename to disable the logfile.
+  To override the filename, execute FxGqlC with the option `-logfile <file>`, or use the option `-logfile` without filename to disable the logfile.  
   When you change the current directory with the USE statement, the logfile follows the current directory (unless the logfile was specified with an absolute path).
