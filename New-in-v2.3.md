@@ -14,3 +14,5 @@
 * The `-logfile` is by default enabled, with the default file name `log.gql`.  
   To override the filename, execute FxGqlC with the option `-logfile <file>`, or use the option `-logfile` without filename to disable the logfile.  
   When you change the current directory with the USE statement, the logfile follows the current directory (unless the logfile was specified with an absolute path).
+* Graphically select files, and insert them into the command line interface.  
+Press `Ctrl-O` to show the file selection dialog.  After selecting a file (or multiple files), the file is added to the console window input, e.g.  `['filename']`.  The filename is transformed to be relative to the current directory.
