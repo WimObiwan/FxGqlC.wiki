@@ -1,6 +1,7 @@
 # New features
 
 * New Datatype: [DATETIME](Datatypes#datetime)
+* Updated SELECT FROM-clause option [-FILEORDER](SELECT-FROM-clause#-fileorder)
 * New Functions for Datetime: [DATEADD](Functions-for-Datetime#dateadd), [DATEDIFF](Functions-for-Datetime#datediff) and [DATEPART](Functions-for-Datetime#datepart)
 * New Functions for Datetime: [GETDATE and GETUTCDATE](Functions-for-Datetime#getdate-and-getutcdate)
 * Updated Function for Text: [MATCHREGEX](Functions-for-Text#matchregex)  
