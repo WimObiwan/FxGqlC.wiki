@@ -11,6 +11,23 @@ Returns the length of a string.
 
 Added in [*v2.4*](New in v2.4).
 
+## MATCHREGEX
+
+### Update
+
+New default behavior for the MatchRegEx function, when used in the output-clause.  When the regular expression doesn't match, the line is filtered/dropped, even when it was valid according to the WHERE-clause.  This new behavior makes it much more intuitive and convenient to write GQL queries that output lines formatted using regular expressions.  The old behavior was to return an empty string.
+
+#### Examples
+
+    -- Return all Belgian phone numbers from in log file
+    SELECT DISTINCT matchregex($line, '(0032\d{8,9})', '$1')
+    -- This is equivalent to the following query in v2.2:
+    SELECT DISTINCT matchregex($line, '(0032\d{8,9})', '$1') WHERE $line match  '(0032\d{8,9})'
+
+#### Compatibility
+
+Updated in [*v2.3*](New in v2.3).
+
 ## PREFIX
 
 Text function PREFIX to return the common prefix of two strings. 
