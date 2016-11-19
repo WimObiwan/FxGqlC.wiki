@@ -54,7 +54,7 @@ Order files based on modification date.  Possible fileorder values are now:
 
 #### Compatibility
 
-Added in [*v2.2*](New in v2.2) and updated in [*v2.3*](New in v2.2).
+Added in [*v2.2*](New in v2.2) and updated in [*v2.3*](New in v2.3).
 
 ### -FORMAT=csv
 
