@@ -13,18 +13,22 @@ Added in [*v2.4*](New in v2.4).
 
 ## MATCHREGEX
 
-### Update
+Replace text in a string, based on a regular expression.   
+When the regular expression doesn't match, the line is filtered/dropped, even when it was valid according to the WHERE-clause.  This new behavior makes it much more intuitive and convenient to write GQL queries that output lines formatted using regular expressions.  Old versions returned an empty string instead of filtering the line.
 
-New default behavior for the MatchRegEx function, when used in the output-clause.  When the regular expression doesn't match, the line is filtered/dropped, even when it was valid according to the WHERE-clause.  This new behavior makes it much more intuitive and convenient to write GQL queries that output lines formatted using regular expressions.  The old behavior was to return an empty string.
-
-#### Examples
+### Examples
 
     -- Return all Belgian phone numbers from in log file
     SELECT DISTINCT matchregex($line, '(0032\d{8,9})', '$1')
+    -- In v2.2 or earlier, no need to add an extra filter:
     -- This is equivalent to the following query in v2.2:
-    SELECT DISTINCT matchregex($line, '(0032\d{8,9})', '$1') WHERE $line match  '(0032\d{8,9})'
+    SELECT DISTINCT matchregex($line, '(0032\d{8,9})', '$1') 
+        WHERE $line match  '(0032\d{8,9})'
+    -- Count all lines grouped by Belgian phone number from a log file, 
+    -- and show the number of lines that don't have a matching phone number.
+    SELECT matchregex($line, '(0032\d{8,9})', '$1', 'n/a'), count(*) GROUP BY 1
 
-#### Compatibility
+### Compatibility
 
 Updated in [*v2.3*](New in v2.3).
 
