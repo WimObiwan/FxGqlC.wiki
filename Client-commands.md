@@ -1,3 +1,16 @@
+# !EXECUTE
+
+Execution of a GQL file from within prompt mode:
+You can call another file from a file, but a maximum depth of 16 has been implemented to prevent infinite loops and stack overflows.
+
+## Example
+
+    !EXECUTE ['gqlfile.gql']
+
+## Compatibility
+
+Added in [*v2.3*](New in v2.3).
+
 # !SET CASEINSENSITIVE
 
 ## Description
