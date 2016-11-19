@@ -39,6 +39,23 @@ The delimiter between the columns is just whitespace (1 or more characters), so 
 
 Added in [*v2.5*](New in v2.5).
 
+### -FILEORDER
+
+Order files based on modification date.  Possible fileorder values are now:
+
+#### Examples
+
+    select * from ['*.csv' -fileorder='filenameasc'] -- v2.3
+    select * from ['*.csv' -fileorder='filenamedesc'] -- v2.3
+    select * from ['*.csv' -fileorder='asc'] -- v2.2, same as 'filenameasc'
+    select * from ['*.csv' -fileorder='desc'] -- v2.2, same as 'filenamedesc'
+    select * from ['*.csv' -fileorder='modificationtimeasc'] -- v2.3
+    select * from ['*.csv' -fileorder='modificationtimedesc'] -- v2.3
+
+#### Compatibility
+
+Added in [*v2.2*](New in v2.2) and updated in [*v2.3*](New in v2.2).
+
 ### -FORMAT=csv
 
 Support for CSV files. The lines are automatically split into columns occording to the CSV standard.
