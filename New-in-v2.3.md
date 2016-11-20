@@ -10,7 +10,7 @@
   A MATCHREGEX function no automatically filters lines.  To get the old behaviour, add `''` as fourth parameter.
 * New Client commands [!ALIAS and @ALIAS](Client-commands#alias-and-alias)
 * New Client command [!EXECUTE](Client-commands#execute)
-* New Client command [!SET AUTOSIZE](Client-commands#setautosize)
+* New Client command [!SET AUTOSIZE and !SET AUTOSIZEROWS](Client-commands#set-autosize-and-set-autosizerows)
 * New Client command [!SET COLUMNDELIMITER](Client-commands#setcolumndelimiter)
 * New Console command [!!SHOWHISTORY](Console-commands#-showhistory)
 
