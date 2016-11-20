@@ -10,6 +10,7 @@
 ## SELECT Statement
 
 * [FROM-clause](SELECT-FROM-clause)
+* [TOP-clause and BOTTOM-clause](SELECT-TOP-BOTTOM-clause)
 * [UNION](SELECT-UNION)
 
 ## Functions
