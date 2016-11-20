@@ -105,6 +105,8 @@ Added in [*v2.4*](New in v2.4).
 By adding `-PROVIDER='directory'`, the FROM clause doesn't read its data from a text file, but from a directory listing of the file system.  
 The returned columns are:
 
+| Column | Description | Data type |
+| --- | --- | --- |
 | FullName | Filename including path and extension | String |
 | Name | Filename excluding path and extension | String |
 | Extension | File extension | String |
@@ -113,6 +115,19 @@ The returned columns are:
 | LastWriteTime | File last modification time | DateTime |
 | LastAccessTime | File last access time | DateTime |
 | Attributes | File attributes | String |
+
+The option `-RECURSE` can be used to list the files recursively.
+
+### Examples
+
+    SELECT * FROM ['*.csv' -provider='directory']
+    SELECT * FROM ['*.csv' -provider='directory' -recurse]
+    SELECT * FROM ['*.csv' -provider='directory' -recurse] where filename like '%xxx%'
+    
+    -- Use the content of the files that were selected using the directory provider.
+    SELECT * FROM [(select * from ['*.csv*' -provider='directory' -recurse] where filename like '%xxx%')]
+    SELECT * FROM [(select * from ['*.csv' -provider='directory'] order by 1 desc)]
+    -- Should be the same as: select * from ['*.txt' -descending]
 
 ## Compressed files
 
