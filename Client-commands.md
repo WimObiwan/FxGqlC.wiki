@@ -46,6 +46,28 @@ You can call another file from a file, but a maximum depth of 16 has been implem
 
 Added in [*v2.3*](New in v2.3).
 
+# !SET AUTOSIZE and !SET AUTOSIZEROWS
+
+When `AUTOSIZE` is set to `ON`, the output rows are formatted in columns of fixed width.  This causes the output processor to buffer all rows to determine the maximum width of all columns.
+
+When returning many rows, buffering all the rows can use a lot of memory.  For this, determining the maximum width can be limited to a specific number of rows by using the command `SET AUTOSIZEROWS`. 
+
+## Examples
+
+    -- Format output in fixed column width table rows:
+    !SET AUTOSIZE ON
+    -- To turn off the autosize feature, you can use:
+    !SET AUTOSIZE OFF  -- =default
+    
+    -- Limit buffering to 10 rows 
+    !SET AUTOSIZEROWS 10  -- Only used when AUTOSIZE is ON.
+    -- Truncated columns are indicated by a tilde as last character.
+    -- !SET AUTOSIZEROWS -1   -- =buffer all rows, default
+
+## Compatibility
+
+Added in [*v2.3*](New in v2.3).
+
 # !SET CASEINSENSITIVE
 
 ## Description
