@@ -1,3 +1,8 @@
+# Startup options
+
+[Startup options](Startup-options)
+
+# GQL Syntax
 
 ## Client commands
 
