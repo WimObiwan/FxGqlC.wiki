@@ -100,6 +100,46 @@ not same as
 
 Added in [*v2.4*](New in v2.4).
 
+### -PROVIDER='data'
+
+By adding `-PROVIDER='directory'`, the FROM clause doesn't read its data from a text file, but from a data source such as a database.
+
+#### Extra options:
+
+* -CLIENT
+  The .net data provider to be used.  
+  These standard providers are supported:
+ 
+  * `System.Data.SqlClient`
+  * `System.Data.Odbc`
+  * `System.Data.OleDb`
+  * `System.Data.OracleClient`
+
+  Other custom data providers can be used: `MySql.Data.MySqlClient`, `System.Data.SQLite`, ...  Have a look at  http://www.sqlsummit.com/DataProv.htm for a list of possible data providers.
+
+* -CONNECTIONSTRING
+
+  The connectionstring defines how to connect using the data provider.  Every provider has its own connection string format.  For detailed information on how to use the connection string, depending on the data provider, you can check this website:  http://www.connectionstrings.com/  
+  This feature makes it even possible to extract data from IBM AS/400, IBM Lotus Notes, Microsoft Access, Microsoft Active Directory, Microsoft Excel, Microsoft Exchange, Microsoft Project, PostgreSQL, VistaDB, Windows (Local index server), ...
+
+#### Limitations
+
+Currently, all columns are returned as datatype 'string'.  Null columns are returned as an empty string.
+
+#### Example
+
+    SELECT * 
+      FROM 
+      ['SELECT * FROM sys.tables'
+        -provider='data' 
+        -client='System.Data.SqlClient' 
+        -connectionstring='Data Source=127.0.0.1\SqlExpress;Initial Catalog=master;Integrated Security=SSPI'
+      ]
+
+#### Compatibility 
+
+Added in [*v2.3*](New in v2.3).
+
 ### -PROVIDER='directory'
 
 By adding `-PROVIDER='directory'`, the FROM clause doesn't read its data from a text file, but from a directory listing of the file system.  
@@ -118,7 +158,7 @@ The returned columns are:
 
 The option `-RECURSE` can be used to list the files recursively.
 
-### Examples
+#### Examples
 
     SELECT * FROM ['*.csv' -provider='directory']
     SELECT * FROM ['*.csv' -provider='directory' -recurse]
@@ -128,6 +168,10 @@ The option `-RECURSE` can be used to list the files recursively.
     SELECT * FROM [(select * from ['*.csv*' -provider='directory' -recurse] where filename like '%xxx%')]
     SELECT * FROM [(select * from ['*.csv' -provider='directory'] order by 1 desc)]
     -- Should be the same as: select * from ['*.txt' -descending]
+
+#### Compatibility 
+
+Added in [*v2.3*](New in v2.3).
 
 ## Compressed files
 
