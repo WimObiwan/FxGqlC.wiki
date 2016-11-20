@@ -2,6 +2,8 @@
 
 * New Datatype: [DATETIME](Datatypes#datetime)
 * Updated SELECT FROM-clause option [-FILEORDER](SELECT-FROM-clause#-fileorder)
+* New SELECT FROM-clause option [-PROVIDER='directory'](SELECT-FROM-clause#-providerdirectory)
+* New SELECT FROM-clause option [-PROVIDER='data'](SELECT-FROM-clause#-providerdata)
 * New Functions for Datetime: [DATEADD](Functions-for-Datetime#dateadd), [DATEDIFF](Functions-for-Datetime#datediff) and [DATEPART](Functions-for-Datetime#datepart)
 * New Functions for Datetime: [GETDATE and GETUTCDATE](Functions-for-Datetime#getdate-and-getutcdate)
 * Updated Function for Text: [MATCHREGEX](Functions-for-Text#matchregex)  
