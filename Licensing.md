@@ -1,4 +1,4 @@
-FxGqlC is Copyright (c) 2006-2013 Fox Innovations - Wim Devos.
+FxGqlC is Copyright (c) 2006-2016 Fox Innovations - Wim Devos.
 FxGqlC is open source and distributed under GPLv3 (GNU General Public License version 3) of the Free Software Foundation.  By downloading, using or redistributing the software, you accept the license.
 
 ### Some implications of the GPL license:
