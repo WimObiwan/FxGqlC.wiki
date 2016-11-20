@@ -104,6 +104,7 @@ Added in [*v2.4*](New in v2.4).
 
 By adding `-PROVIDER='directory'`, the FROM clause doesn't read its data from a text file, but from a directory listing of the file system.  
 The returned columns are:
+
 | FullName | Filename including path and extension | String |
 | Name | Filename excluding path and extension | String |
 | Extension | File extension | String |
