@@ -9,6 +9,7 @@
 * Updated Function for Text: [MATCHREGEX](Functions-for-Text#matchregex)  
   A MATCHREGEX function no automatically filters lines.  To get the old behaviour, add `''` as fourth parameter.
 * New Client command [!EXECUTE](Client-commands#execute)
+* New Client commands [!ALIAS and @ALIAS](Client-commands#alias-and-alias)
 * New Console command [!!SHOWHISTORY](Console-commands#-showhistory)
 
 # Changes
