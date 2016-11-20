@@ -1,3 +1,38 @@
+# !ALIAS and @ALIAS
+
+Define a new alias, or update an existing one:
+
+    !ALIAS <alias> <command>
+
+Use an alias:
+
+    @<alias>
+
+The command can be parameterized by using the placeholders `$1`, `$2`, `$3`, ... in de `<command>` definition.  They will be replaced by the parameter used to call the alias (or an empty string if the parameter wasn't present).
+
+Default values for the parameters can be defined by using the syntax: `$(1, <defaultvalue>)`.  In this case, `<defaultvalue>` will be used instead of an empty string when the parameter is not present.
+
+## Examples
+
+    -- Define the alias
+    !ALIAS dir select [Name], [Length], [LastWriteTime], [Attributes] from ['*.*' -provider='directory'] 
+    -- Use the alias
+    @DIR 
+    
+    -- Or, with a parameter
+    !ALIAS dir select [Name], [Length], [LastWriteTime], [Attributes] from ['$1' -provider='directory'] 
+    @DIR *.LOG 
+    @DIR -- gives an error since file '' was not found.
+    
+    -- Parameter with default value
+    !ALIAS dir select [Name], [Length], [LastWriteTime], [Attributes] from ['$(1,*.*)' -provider='directory']
+    @DIR *.LOG
+    @DIR -- same as @DIR *.*
+
+## Compatibility
+
+Added in [*v2.3*](New in v2.3).
+
 # !EXECUTE
 
 Execution of a GQL file from within prompt mode:
