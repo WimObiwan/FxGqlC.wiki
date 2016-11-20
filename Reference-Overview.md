@@ -1,8 +1,7 @@
 
 ## Client commands
 
-* [!SET CASEINSENSITIVE](Client-command-SET-CASEINSENSITIVE)
-* [!SET CULTURE](Client-command-SET-CULTURE)
+[Client commands](Client-commands)
 
 ## Datatypes
 
