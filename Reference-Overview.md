@@ -17,5 +17,6 @@
 
 * [Functions for Aggregation](Functions-for-Aggregation)
 * [Functions for Conversion](Functions-for-Conversion)
+* [Functions for Datetime](Functions-for-Datetime)
 * [Functions for Text](Functions-for-Text)
 * [Functions (Other)](Functions-(Other))
