@@ -68,6 +68,19 @@ When returning many rows, buffering all the rows can use a lot of memory.  For t
 
 Added in [*v2.3*](New in v2.3).
 
+# !SET COLUMNDELIMITER
+
+Custom column delimiter.
+
+## Examples
+
+    !SET COLUMNDELIMITER ' '
+    !SET COLUMNDELIMITER '\t'    --Tab character, the delimiter text is unescaped using the regular expression rules.
+
+## Compatibility
+
+Added in [*v2.3*](New in v2.3).
+
 # !SET CASEINSENSITIVE
 
 ## Description
