@@ -20,6 +20,7 @@
 
 ## Other statements
 
+* [DECLARE and SET](DECLARE-and-SET-Statements)
 * [USE](USE-Statement)
 
 ## Functions
