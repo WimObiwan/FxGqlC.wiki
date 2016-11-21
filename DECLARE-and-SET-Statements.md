@@ -5,7 +5,9 @@ Added support for variables.  Setting variables in select output (e.g. select )i
 
     DECLARE @var string
     SET @var = 'US' + ' ' + 'Open'
-    SELECT [Winner] FROM ['Tennis-ATP-2011.csv' -heading=on] WHERE [Tournament] = @var AND [Round] = 'The Final'
+    SELECT [Winner] 
+      FROM ['Tennis-ATP-2011.csv' -heading=on]
+      WHERE [Tournament] = @var AND [Round] = 'The Final'
 
 ### Compatibility
 
