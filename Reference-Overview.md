@@ -23,8 +23,10 @@
 * [DECLARE and SET](DECLARE-and-SET-Statements)
 * [USE](USE-Statement)
 
-## Functions
+## Functions and expressions
 
+* [Variables](DECLARE-and-SET-Statements)
+* [System Variables](System-Variables)
 * [Functions for Aggregation](Functions-for-Aggregation)
 * [Functions for Conversion](Functions-for-Conversion)
 * [Functions for Datetime](Functions-for-Datetime)
