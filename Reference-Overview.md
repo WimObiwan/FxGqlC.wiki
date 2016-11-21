@@ -18,6 +18,10 @@
 * [TOP-clause and BOTTOM-clause](SELECT-TOP-BOTTOM-clause)
 * [UNION](SELECT-UNION)
 
+## Other statements
+
+* [USE](USE-Statement)
+
 ## Functions
 
 * [Functions for Aggregation](Functions-for-Aggregation)
