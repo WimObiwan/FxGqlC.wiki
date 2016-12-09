@@ -31,7 +31,7 @@ Default values for the parameters can be defined by using the syntax: `$(1, <def
 
 ## Compatibility
 
-Added in [*v2.3*](New in v2.3).
+Added in [*v2.3*](Release-notes#v230).
 
 # !EXECUTE
 
@@ -44,7 +44,7 @@ You can call another file from a file, but a maximum depth of 16 has been implem
 
 ## Compatibility
 
-Added in [*v2.3*](New in v2.3).
+Added in [*v2.3*](Release-notes#v230).
 
 # !SET AUTOSIZE and !SET AUTOSIZEROWS
 
@@ -66,7 +66,7 @@ When returning many rows, buffering all the rows can use a lot of memory.  For t
 
 ## Compatibility
 
-Added in [*v2.3*](New in v2.3).
+Added in [*v2.3*](Release-notes#v230).
 
 # !SET CASEINSENSITIVE
 
@@ -103,7 +103,7 @@ Custom column delimiter.
 
 ## Compatibility
 
-Added in [*v2.3*](New in v2.3).
+Added in [*v2.3*](Release-notes#v230).
 
 # !SET CULTURE
 
