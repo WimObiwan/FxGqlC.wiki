@@ -9,4 +9,4 @@ Change the working directory with the `USE` statement.  Similar to the cd/chdir 
 
 ### Compatibility
 
-Added in [*v2.2*](New in v2.2).
+Added in [*v2.2*](Release-notes#v220).
