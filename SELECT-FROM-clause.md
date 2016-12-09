@@ -98,7 +98,7 @@ not same as
 
 #### Compatibility
 
-Added in [*v2.4*](New in v2.4).
+Added in [*v2.4*](Release-notes#v240).
 
 ### -PROVIDER='data'
 
@@ -178,4 +178,4 @@ Added in [*v2.3*](New in v2.3).
 * Support for ZIP files without password.
 * Support for additional compression files: 7-zip (.7z), TAR, GZip, BZIP2 and RAR.  Only compression files without password are currently supported.
 SELECT * FROM [AirportCodes.7z]
-  Added in [*v2.4*](New in v2.4).
+  Added in [*v2.4*](Release-notes#v240).
