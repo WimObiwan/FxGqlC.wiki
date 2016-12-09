@@ -90,7 +90,7 @@ The default is case insensitive. This setting only affects the string comparison
 
 ## Compatibility
 
-Added in [*v2.5*](New in v2.5).
+Added in [*v2.5*](Release-notes#v250).
 
 # !SET COLUMNDELIMITER
 
@@ -134,4 +134,4 @@ Culture can be changed with the client command `!SET CULTURE <id>`  This is espe
 
 ## Compatibility
 
-Added in [*v2.5*](New in v2.5).
+Added in [*v2.5*](Release-notes#v250).
