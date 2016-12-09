@@ -29,4 +29,4 @@ Valid ISO prefixes are: k (kilo), M (Mega), G (Giga), T (Terra), P (Peta) and E 
 
 #### Compatibility
 
-Added in [*v2.4*](New in v2.4).
+Added in [*v2.4*](Release-notes#v240).
