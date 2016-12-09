@@ -37,7 +37,7 @@ The delimiter between the columns is just whitespace (1 or more characters), so 
 
 #### Compatibility
 
-Added in [*v2.5*](New in v2.5).
+Added in [*v2.5*](Release-notes#v250).
 
 ### -FILEORDER
 
