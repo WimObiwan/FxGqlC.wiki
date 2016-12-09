@@ -7,7 +7,7 @@
 
 ### Compatibility
 
-Added in [*v2.3*](New in v2.3).
+Added in [*v2.3*](Release-notes#v230).
 
 ## DATEDIFF
 
@@ -24,7 +24,7 @@ Added in [*v2.3*](New in v2.3).
 
 ### Compatibility
 
-Added in [*v2.3*](New in v2.3).
+Added in [*v2.3*](Release-notes#v230).
 
 ## DATEPART
 
@@ -47,7 +47,7 @@ Added in [*v2.3*](New in v2.3).
 
 ### Compatibility
 
-Added in [*v2.3*](New in v2.3).
+Added in [*v2.3*](Release-notes#v230).
 
 ## GETDATE and GETUTCDATE
 
@@ -58,5 +58,5 @@ Added in [*v2.3*](New in v2.3).
 
 ### Compatibility
 
-Added in [*v2.3*](New in v2.3).
+Added in [*v2.3*](Release-notes#v230).
 
