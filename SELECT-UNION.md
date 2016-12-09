@@ -17,4 +17,4 @@ Be aware that, as with *T-SQL*:
 
 #### Compatibility
 
-Added in [*v2.4*](New in v2.4).
+Added in [*v2.4*](Release-notes#v240).
