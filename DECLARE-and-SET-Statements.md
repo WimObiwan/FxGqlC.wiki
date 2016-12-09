@@ -11,4 +11,4 @@ Added support for variables.  Setting variables in select output (e.g. select )i
 
 ### Compatibility
 
-Added in [*v2.2*](New in v2.2).
+Added in [*v2.2*](Release-notes#v220).
