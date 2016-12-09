@@ -54,7 +54,7 @@ Order files based on modification date.  Possible fileorder values are now:
 
 #### Compatibility
 
-Added in [*v2.2*](New in v2.2) and updated in [*v2.3*](New in v2.3).
+Added in [*v2.2*](New in v2.2) and updated in [*v2.3*](Release-notes#v230).
 
 ### -FORMAT=csv
 
@@ -138,7 +138,7 @@ Currently, all columns are returned as datatype 'string'.  Null columns are retu
 
 #### Compatibility 
 
-Added in [*v2.3*](New in v2.3).
+Added in [*v2.3*](Release-notes#v230).
 
 ### -PROVIDER='directory'
 
@@ -171,7 +171,7 @@ The option `-RECURSE` can be used to list the files recursively.
 
 #### Compatibility 
 
-Added in [*v2.3*](New in v2.3).
+Added in [*v2.3*](Release-notes#v230).
 
 ## Compressed files
 
