@@ -9,7 +9,7 @@ Returns the length of a string.
 
 ### Compatibility
 
-Added in [*v2.4*](New in v2.4).
+Added in [*v2.4*](Release-notes#v240).
 
 ## MATCHREGEX
 
@@ -35,7 +35,7 @@ Updated in [*v2.3*](New in v2.3).
 ## PREFIX
 
 Text function PREFIX to return the common prefix of two strings. 
-An aggregation function PREFIX (with 1 argument) is also available (since [*v2.4*](New in v2.4)).
+An aggregation function PREFIX (with 1 argument) is also available (since [*v2.4*](Release-notes#v240)).
 
 ### Example
 
