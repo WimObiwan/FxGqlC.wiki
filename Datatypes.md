@@ -2,7 +2,7 @@
 
 ### Compatibility
 
-Added in [*v2.3*](New in v2.3).
+Added in [*v2.3*](Release-notes#v230).
 
 ## FLOAT
 
