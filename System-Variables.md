@@ -18,7 +18,7 @@ Returns current filename (without path).
 
 ### Compatibility
 
-Updated in [*v2.2*](New in v2.2).
+Updated in [*v2.2*](Release-notes#v220).
 
 ## $FULLFILENAME
 
@@ -40,4 +40,4 @@ This variable is only valid in the context of a running query.
 
 ### Compatibility
 
-Added in [*v2.2*](New in v2.2).
+Added in [*v2.2*](Release-notes#v220).
