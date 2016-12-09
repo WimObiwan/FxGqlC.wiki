@@ -30,7 +30,7 @@ When the regular expression doesn't match, the line is filtered/dropped, even wh
 
 ### Compatibility
 
-Updated in [*v2.3*](New in v2.3).
+Updated in [*v2.3*](Release-notes#v230).
 
 ## PREFIX
 
