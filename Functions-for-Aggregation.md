@@ -17,7 +17,7 @@
 
 ### Compatibility
 
-Added in [*v2.5*](New in v2.5).
+Added in [*v2.5*](Release-notes#v250).
 
 ## PREFIX 
 
