@@ -13,6 +13,8 @@
 * New Function for Text [PREFIX](Functions-for-Text#prefix)
 * New Client command [!SET CASEINSENSITIVE](Client-commands#set-caseinsensitive)
 * New Client command [!SET CULTURE](Client-commands#set-culture)
+* FxGqlC is now an approved [Chocolatey package](https://chocolatey.org/packages/fxgqlc)
+  Installation on Windows `choco install fxgqlc`
 
 # v2.4.0
 
