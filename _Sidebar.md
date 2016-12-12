@@ -1,1 +1,1 @@
-[Release Notes](Release_Notes)
+[Release Notes](Release-Notes)
