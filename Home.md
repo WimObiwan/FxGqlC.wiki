@@ -25,8 +25,15 @@ The easiest is to use [Chocolatey](https://chocolatey.org/), since [FxGqlC is an
     # First, install Chocolatey (if this hasn't been done before)
     iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))
 
-    # Then, install fxgqlc
-    choco install fxgqlc
+    # Then, install fxgqlc:  (this upgrade command installs fxgqlc if not already installed)
+    choco upgrade fxgqlc
+
+    # The chocolatey package moderators take their time to approve the packages thoroughly.
+    # To get the latest version, you can bypass moderation by adding the version, e.g. 
+    choco upgrade fxgqlc -version 2.6.0
+
+    # Early adopters can install pre-release versions of fxgqlc:
+    choco upgrade fxgqlc -pre
 
 ## Reference
 
