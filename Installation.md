@@ -38,4 +38,4 @@ We haven't yet created a PPA (this is on the roadmap, [#53](https://github.com/W
 
 ## Cross platform / *XCopy deployment* / Portable Application
 
-Download the ZIP file `fxgqlc-x.y.z.zip` from the [releases](https://github.com/WimObiwan/FxGqlC/releases), and extract it anywhere you need it.
+Download `fxgqlc-x.y.z.zip` or `fxgqlc.x.y.z.tar.gz` from the [releases](https://github.com/WimObiwan/FxGqlC/releases), and extract it anywhere you need it.
