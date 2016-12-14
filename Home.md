@@ -1,4 +1,4 @@
-<img src="http://nojsstats.appspot.com/UA-2703249-8/github.com/WimObiwan/FxGqlC/wiki/Home/" />
+<img src="http://nojsstats.appspot.com/UA-2703249-8/github.com" />
 
 ## FxGqlC
 
