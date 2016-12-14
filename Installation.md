@@ -26,6 +26,8 @@ By far, the easiest way is to use [Chocolatey](https://chocolatey.org/), since [
     # To uninstall fxgqlc, just run:
     choco uninstall fxgqlc
 
+Concerning non-approved packages: *"Until approved, you should consider this package version unsafe - it could do very bad things to your system (it probably doesn't but you have been warned, that's why we have moderation)."*
+
 Alternatively, you can use [ChocolateyGUI](https://github.com/chocolatey/ChocolateyGUI/blob/develop/README.md) to search and install fxgqlc.
 
 ## Linux (Debian / Ubuntu)
