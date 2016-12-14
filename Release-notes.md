@@ -3,6 +3,10 @@
 
 * New [Functions (Other)](Functions (Other)): [Stateful function LAG](Functions-(Other)#stateful-function-lag)
 
+#### Changes
+
+* The auto-updating has been removed.  We decided that upgrading is the responsibility of a package manager.  E.g. on Windows, upgrade/install by running `choco upgrade fxgqlc`.  
+
 # v2.5.0
 
 * New Datatype: [FLOAT](Datatypes#float)
@@ -25,7 +29,7 @@
 * Added support for WARNINGs, to continue execution when a minor error occures.  These warnings are shown at the end of the execution of a query (batch).  They are not shown in the middle of the output.
 * Added support for INTEGER [multipliers](Datatypes#multipliers).
 
-### Breaking changes
+#### Breaking changes
 
 * From now on, statements in a batch of GQL-statements must always be separated by a semicolon (`;`).  Previously, a semicolon was optional, and the parser was able to unambiguously detect the several statements.  Since the introduction of the `UNION` construct, this is grammatically no longer possible.
 * Changed the precedence of MATCH and LIKE.  Now, they take higher precedence than NOT/AND/OR.  
@@ -55,7 +59,7 @@
 * New Client command [!SET COLUMNDELIMITER](Client-commands#set-columndelimiter)
 * New Console command [!!SHOWHISTORY](Console-commands#-showhistory)
 
-### Changes
+#### Changes
 
 * Improved the history logic in prompt mode:
   * The history has been extended from 10 to 50 lines, and some annoying bugs have been solved.
@@ -72,7 +76,7 @@ Press `Ctrl-O` to show the file selection dialog.  After selecting a file (or mu
 * New Statement: [USE](USE-Statements)
 * New System Variable: [$FULLFILENAME](System-Variables#fullfilename)
 
-### Changes
+#### Changes
 
 * Changed meaning of System Variable [$FILENAME](System-Variables#filename).  Before v2.2, the full filename was returned (same behavior as current system variable $FULLFILENAME)
 
