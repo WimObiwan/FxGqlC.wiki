@@ -5,7 +5,7 @@
 
 #### Changes
 
-* The auto-updating has been removed.  We decided that upgrading is the responsibility of a package manager.  E.g. on Windows, upgrade/install by running `choco upgrade fxgqlc`.  We plan (#52) to re-add an automatic check to warn the user about an outdated version (now based on the GitHub ecosystem).
+* The auto-updating has been removed.  We decided that upgrading is the responsibility of a package manager.  E.g. on Windows, upgrade/install by running `choco upgrade fxgqlc`.  We plan ([#52](https://github.com/WimObiwan/FxGqlC/issues/52)) to re-add an automatic check to warn the user about an outdated version (now based on the GitHub ecosystem).
 
 # v2.5.0
 
