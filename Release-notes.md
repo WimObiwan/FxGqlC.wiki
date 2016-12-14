@@ -1,3 +1,5 @@
+Note:
+> This page will be moved to [GitHub Releases](https://github.com/WimObiwan/FxGqlC/releases) in the future.
 
 # v2.6.0
 
