@@ -8,6 +8,10 @@ FxGqlC is an open source command line tool used to analyze text files with a lan
 The GQL language of FxGqlC is based on T-SQL, the SQL variant used in [Microsoft SQL Server](https://en.wikipedia.org/wiki/Microsoft_SQL_Server).  
 FxGqlC was originally developed for extracting useful information from huge log files in a very fast way. 
 
+## Latest Version
+
+[Latest release](https://github.com/WimObiwan/FxGqlC/releases/latest)
+
 ## Migration of documentation to GitHub
 
 The FxGqlC documentation is being migrated from Google Sites to GitHub Wiki.
