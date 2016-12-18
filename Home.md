@@ -10,7 +10,7 @@ FxGqlC was originally developed for extracting useful information from huge log 
 
 ## Latest Version
 
-[Latest release](https://github.com/WimObiwan/FxGqlC/releases/latest)
+[Latest release - Release notes & download](https://github.com/WimObiwan/FxGqlC/releases/latest)
 
 ## Migration of documentation to GitHub
 
